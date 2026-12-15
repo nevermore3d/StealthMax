@@ -156,8 +156,8 @@ Different printers and use cases require different solutions - choose the Stealt
 
 ## (2.2) Documentation
  - ### Manual
-   soon<sup>tm</sup><br>
-   In the meantime, you may find the [DOPM focused installation documentation](https://github.com/nevermore3d/StealthMax/blob/main/Docs/DOPM/DOPM_Preparation.md) useful.
+   The [StealthMax Assembly Manual](Docs/installation/StealthMax_Manual.md) ([PDF](Docs/installation/StealthMax_Manual.pdf)) covers the Regular StealthMax (300) and StealthMax S (250), using Back Panel Mount or Direct On Panel Mount.<br>
+   For more photos, see the detailed [DOPM](Docs/DOPM/DOPM_Preparation.md) and [BPM](Docs/BPM/BPM_Preparation.md) step-by-step guides.
 
  - ### Print Guide
    Our interactive [Print Guide](https://bit.ly/NevermoreStealthMaxPrintGuide) helps you find the parts you need to print and lets you download all the required STL files at once.
@@ -198,7 +198,8 @@ See our interactive [Bill of Materials / Sourcing Guide](https://bit.ly/Nevermor
 # (4) Contributing
 **We welcome your contributions!** <br>
 Report any difficulties, suggest ideas, propose solutions, and create new designs or enhance existing ones.
-Whether on GitHub or the [Nevermore Discord](https://discord.gg/H8tZ9fZVQ4), your input is valued and appreciated!
+Whether on GitHub or the [Nevermore Discord](https://discord.gg/H8tZ9fZVQ4), your input is valued and appreciated!<br>
+To improve the Assembly Manual, see the [manual editing guide](Docs/installation/README.md). It explains how to rebuild the PDF.
 
 [![Discord](https://img.shields.io/discord/1017933489779245137?style=flat-square&logo=discord&logoColor=white&label=Discord&labelColor=%237785cc&color=grey&link=https%3A%2F%2Fdiscord.gg%2FH8tZ9fZVQ4)](https://discord.gg/H8tZ9fZVQ4)
 
